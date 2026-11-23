@@ -5,7 +5,7 @@
   "timezone": "UTC",
   "from": "2026-04-22",
   "toExclusive": "2026-05-22",
-  "generatedAt": "2026-11-18T14:11:00.616Z",
+  "generatedAt": "2026-11-23T13:14:59.117Z",
   "files": {
     "EURUSD": {
       "path": "market-data/eurusd-m1-bid-2026-04-22-2026-05-22.csv",
